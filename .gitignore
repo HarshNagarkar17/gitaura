@@ -1,0 +1,7 @@
+/dist
+/build
+/gitaura.egg-info
+/__pycache__
+.env
+
+/gitaura/__pycache__
