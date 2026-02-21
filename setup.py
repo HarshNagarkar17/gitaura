@@ -9,7 +9,7 @@ long_description = (this_directory / "README.md").read_text(encoding="utf-8")
 
 setup(
     name="gitaura",
-    version="0.1.1",
+    version="0.1.3",
     description="A Python CLI for git repository analytics: commits, file churn, branches, hotspots",
     long_description=long_description,
     long_description_content_type="text/markdown",
