@@ -1,11 +1,11 @@
-# gitinfo
+# gitaura
 
 A Python CLI for git repository analytics. Visualize commit activity, analyze file churn, explore branch history, and discover where you work most—all from the terminal.
 
 ## Installation
 
 ```bash
-pip install gitinfo
+pip install gitaura
 ```
 
 ```
@@ -80,63 +80,63 @@ Apply to most commands:
 **Commit bars by week, filtered by author**
 
 ```bash
-gitinfo -p week -u "alice@company.com"
+gitaura -p week -u "alice@company.com"
 ```
 
 **File type breakdown for 2024**
 
 ```bash
-gitinfo --files -a 2024-01-01 -b 2024-12-31
+gitaura --files -a 2024-01-01 -b 2024-12-31
 ```
 
 **Most modified files**
 
 ```bash
-gitinfo --churn
+gitaura --churn
 ```
 
 **Hotspots — high churn and many contributors**
 
 ```bash
-gitinfo --hotspots --min-churn 100
+gitaura --hotspots --min-churn 100
 ```
 
 **Refactor vs feature density**
 
 ```bash
-gitinfo --refactor
+gitaura --refactor
 ```
 
 **Stale branches (no activity in 60 days)**
 
 ```bash
-gitinfo --stale --stale-days 60
+gitaura --stale --stale-days 60
 ```
 
 **Branch divergence from main**
 
 ```bash
-gitinfo --divergence
+gitaura --divergence
 ```
 
 **Compare main and feature branch**
 
 ```bash
-gitinfo --compare main feature-branch
-gitinfo --compare main origin/feature-branch
+gitaura --compare main feature-branch
+gitaura --compare main origin/feature-branch
 ```
 
 **Where do I work most?**
 
 ```bash
-gitinfo --work-map
-gitinfo --work-map -u "me@email.com"
+gitaura --work-map
+gitaura --work-map -u "me@email.com"
 ```
 
 **Merge timeline**
 
 ```bash
-gitinfo --merge-timeline
+gitaura --merge-timeline
 ```
 
 ---
